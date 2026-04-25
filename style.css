@@ -3,15 +3,11 @@ html{
 }
 
 .container{
-   
-    height: 100vh;
     display: grid;  
     grid-template-areas: "video-principal propaganda"
                          "video-principal videos-relacionados";
-    grid-template-columns: 1fr 580px;
-    grid-template-rows: 56px 1fr;
     gap: 15px;
-    padding: 20px;
+    padding: 32px;
     background-image: 
     linear-gradient(rgba(78, 39, 39, 0.8), rgba(65, 33, 37, 0.8)), 
     url('image/cod.fundos.png');
@@ -35,9 +31,7 @@ html{
     border: solid blue;
     height: 150px;
     width: 250px;
-    background-image: 
-    linear-gradient(rgba(78, 39, 39, 0.8), rgba(249, 249, 252, 0.8)), 
-    url('image/cod.fundos.png');
+    
   
 }
 
@@ -64,9 +58,6 @@ video {
     margin-bottom:25px;
     
 }
-
-
-
 
 
 .video-principal .view{

@@ -1,9 +1,22 @@
-@media(max-width:900px){
+@media(max-width:600px){
     .container{
-        max-width: 650px;
+        
+        height: 100%;
         display: flex;
         flex-direction: column;
+        justify-content: center;
+        align-items: center;
 
+    }
+
+    .video-principal{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .propaganda{
+        margin-right: 250px;
     }
 
     
@@ -11,19 +24,18 @@
     .video-1{
         max-width: 300px;
         
+        
     }
 
     .video{
-        
+        display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         margin-right:80px;
     }
 
-    .propaganda{
-        margin-left:10px;
-    }
+    
 
     .redes{
         margin-left: 10px;
