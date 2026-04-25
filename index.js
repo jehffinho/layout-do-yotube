@@ -12,29 +12,28 @@ window.onload = function() {
 }
 
 
-
 const principal = document.querySelector('.video-1');
 const infoPrincipal = document.querySelector('.video-principal .informacoes');
 
-const relacionados = document.querySelectorAll('.videos-relacionados .video video');
+const containersRelacionados = document.querySelectorAll('.videos-relacionados .video');
 
+containersRelacionados.forEach(container => {
+    container.addEventListener('click', function() {
 
-
-relacionados.forEach(videoClicado => {
-    videoClicado.addEventListener('click', function() {
-       
+        const videoClicado = this.querySelector('video');
+        const divInfoClicada = this.querySelector('.informacoes');
+        
+        if (!videoClicado || !divInfoClicada) return; 
+    
         const srcAntigo = principal.src;
-        principal.src = this.src;
-        this.src = srcAntigo;
+        principal.src = videoClicado.src;
+        videoClicado.src = srcAntigo;
 
-        
-        const divInfoClicada = this.parentElement.querySelector('.informacoes');
-        
-     
+      
         const h1Principal = infoPrincipal.querySelector('h1');
         const descPrincipal = infoPrincipal.querySelector('.descricao-principal');
 
-     
+        
         const h2Relacionado = divInfoClicada.querySelector('.titulo');
         const pRelacionado = divInfoClicada.querySelector('p:nth-of-type(2)'); 
 
@@ -50,8 +49,14 @@ relacionados.forEach(videoClicado => {
 
       
         principal.play();
-    })
-})
+
+        
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+});
 
 
 
